@@ -1,10 +1,10 @@
 {
     "version":  "0.1.0",
     "notes":  "Vesper DSP v0.1.0 GPUI 네이티브 전면 개편 릴리즈\n\n- WebView2(Tauri) 의존성을 완전히 제거하고 순수 Rust + GPUI 기반 네이티브 데스크톱 앱으로 전면 개편.\n- 커스텀 GPUI 크레이트(vesper-gpui-tw, vesper-gpui-kit, vesper-runtime) 도입으로 기존 UI·색감·가우시안 블러·드롭다운·모달 및 모든 DSP/AutoEQ/Spatial 3D/Taskbar/APO 기능 1:1 이식.\n- Windows 실행 파일·작업 표시줄·Alt+Tab·트레이·바로가기 전용 아이콘 적용.\n- NSIS 인스톨러에 Explorer(VesperTaskbar.dll) / Audio(vesper_apo.dll) DLL 잠금 안전 해제 및 설치 완료 후 자동 실행 기능 추가.",
-    "pub_date":  "2026-12-13T17:19:13.576Z",
+    "pub_date":  "2026-12-13T17:23:05.683Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOWFKc3kyQTZ5dmNjSEp6NnRCTXAybE5NOXU3bWpCdFhjMkdmOEtibFNYcUNZSWcxV09sMjQrSExqbjFudGN1SjcvcTdyTGFxUWxoRmpjV3I2UU1KdmVqUEJMZVdNZFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTgyMzMzCWZpbGU6VmVzcGVyRFNQXzAuMS4wX3g2NC1zZXR1cC5leGUKUW14YnpQTHkzWEVqTElMcEg5akpiNlFNdm5pWjFnZkgzZXVPK2lEeFBtOHRwQXBHbkpvek9sejBKTG00NmtycG4vbmdGUnBLbWw2VXlPNm90SHdBQWc9PQo=",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOWFKc3kyQTZ5dlpxU01wekRQTm5EWWRTVnAvZTBqMzF3YzAwRndFQTUyS0FiTGVicXBkbzdJeVZDYXlUeW9UbkRacjhaUjVuVzR5SDArZHczNzVsYnJvbXJnZlRuL2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTgyNTgxCWZpbGU6VmVzcGVyRFNQXzAuMS4wX3g2NC1zZXR1cC5leGUKeHZjVXRweW9lMjExL21wZDEyU1RSeXdOVHQ1YUthMmh6WTgzaEpoQi9STnFjWnJzMkVpN3k1alpWQm0wb0lDeDhVV2hpRGUyUWhRYXhsY1IwTFlYQUE9PQo=",
                                              "url":  "https://github.com/minseokk77/vesper-dsp/releases/download/v0.1.0/VesperDSP_0.1.0_x64-setup.exe"
                                          }
                   }
