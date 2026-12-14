@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.2",
-    "notes":  "Vesper DSP v0.1.2 안정성·진단 개선 릴리즈\n\n- 일시적인 WASAPI 버퍼 언더런/오버런(XRUN) 경고 시 엔진이 중단되지 않고 카운터만 누적하도록 수정.\n- 치명적 장치 분리 오류 발생 시 1.2초 후 엔진 자동 복구 재연결 루프 추가.\n- 부팅 시 외부 EQ 복원 후 최신 AutoEQ를 합산하도록 초기화 순서 보정.\n- Signal Path 모달이 실제 활성 WASAPI 스트림 샘플레이트·채널을 우선 표시하도록 개선.\n- 상세 진단 JSON에 `engine_status`(XRUN 통계) 및 `effective_eq`(최종 합산 EQ) 필드 추가.",
-    "pub_date":  "2026-12-14T13:45:16.792Z",
+    "version":  "0.1.3",
+    "notes":  "Vesper DSP v0.1.3 패치 릴리즈\n\n- Hi-Fi 직결(Windows Direct APO) 모드에서도 Vesper EQ 외부 밴드 적용 상태(`applied_revision`)를 정상 판정해 Vesper EQ 및 Signal Path에 즉시 `적용`으로 표시되도록 수정.",
+    "pub_date":  "2026-12-14T14:01:54.439Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOWFKc3kyQTZ5dlFpSGF4UnEwV0lzNE9wc0tRSVdJQ2NEaWlXd3ZyTHc2K0V6UVJCRG5yNkJUWEVlaWJWbCtwMjZlTHVkN3EvdThmdnMwQ0Z0NmJ6aGN4TTFFNWdXUXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU1OTEyCWZpbGU6VmVzcGVyRFNQXzAuMS4yX3g2NC1zZXR1cC5leGUKbEpGVWdpVVF0YjVvRlVsTkJxcitZS2Y0akQvVWYvTHNobHlVTWlaYWh6VUVKZm1NZ3pvWmVOa2FCVGtBbkQ2S1NOenpVbGdDc0p2aFFEOWpBTkNGQUE9PQo=",
-                                             "url":  "https://github.com/minseokk77/vesper-dsp/releases/download/v0.1.2/VesperDSP_0.1.2_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOWFKc3kyQTZ5dlppaUdxSVU1ZEVKeks5eUtxbUZ2T0lkdTc2aHpkeUlNWGYyV2F1cXBsL3hxRFNmdVc1QlVScTc2cTV0amZzOXQvd2FnTHV5cndrc3dKL1FlTGxleFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU2OTA0CWZpbGU6VmVzcGVyRFNQXzAuMS4zX3g2NC1zZXR1cC5leGUKTHptd2llcitmWEVzRFhxd1lzdmFpN0RqOXJyaXVaUThldWtnRSt6dGVJQ3lQQ01qeThUaCticTBrRkppV0ZNdjZDWGJsOE5DS1BDUk82VEROb1FYQXc9PQo=",
+                                             "url":  "https://github.com/minseokk77/vesper-dsp/releases/download/v0.1.3/VesperDSP_0.1.3_x64-setup.exe"
                                          }
                   }
 }
