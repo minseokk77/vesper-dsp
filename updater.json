@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.3",
-    "notes":  "Vesper DSP v0.1.3 패치 릴리즈\n\n- Hi-Fi 직결(Windows Direct APO) 모드에서도 Vesper EQ 외부 밴드 적용 상태(`applied_revision`)를 정상 판정해 Vesper EQ 및 Signal Path에 즉시 `적용`으로 표시되도록 수정.",
-    "pub_date":  "2026-12-14T14:01:54.439Z",
+    "version":  "0.1.4",
+    "notes":  "Vesper DSP v0.1.4 자동 EQ(OPRA 이어폰/헤드폰) 검색 수정 릴리즈\n\n- OPRA GitHub 저장소 인덱싱 필터를 실제 구조(`database/vendors/.../products/.../eq/.../info.json`)에 맞게 수정.\n- OPRA `info.json` 파라메트릭 EQ(`parameters.gain_db`, `parameters.bands`) 전용 파서 추가.\n- 이어폰 검색 시 OPRA 인덱스가 아직 적재되지 않았으면 백그라운드 자동 재시도 후 검색 결과를 즉시 갱신하도록 개선.",
+    "pub_date":  "2026-12-18T15:41:52.951Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOWFKc3kyQTZ5dlppaUdxSVU1ZEVKeks5eUtxbUZ2T0lkdTc2aHpkeUlNWGYyV2F1cXBsL3hxRFNmdVc1QlVScTc2cTV0amZzOXQvd2FnTHV5cndrc3dKL1FlTGxleFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU2OTA0CWZpbGU6VmVzcGVyRFNQXzAuMS4zX3g2NC1zZXR1cC5leGUKTHptd2llcitmWEVzRFhxd1lzdmFpN0RqOXJyaXVaUThldWtnRSt6dGVJQ3lQQ01qeThUaCticTBrRkppV0ZNdjZDWGJsOE5DS1BDUk82VEROb1FYQXc9PQo=",
-                                             "url":  "https://github.com/minseokk77/vesper-dsp/releases/download/v0.1.3/VesperDSP_0.1.3_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOWFKc3kyQTZ5dmJSUVpOUWtEcEs2TTY2WkJUUTZCL0RLMW8rKyt0bGR0ODFuc28vZ1JyaGpRV2xTb1NibnNRUjQ3SHl1WHV3U3ZHQXJwdXZLaUgyWE80WTlyQXc3cWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjA4NTA3CWZpbGU6VmVzcGVyRFNQXzAuMS40X3g2NC1zZXR1cC5leGUKYk9jZE0rRzJLNEhaYnRGRGZTWHp4RjBlWWluZGwwMitCcTNIMzI1VUVmMHR1a1orYnRsN1JzcHhlc3ZHcjJka2NscUFIYXUyTUVEMWN3NnJ2c2dTQ2c9PQo=",
+                                             "url":  "https://github.com/minseokk77/vesper-dsp/releases/download/v0.1.4/VesperDSP_0.1.4_x64-setup.exe"
                                          }
                   }
 }
