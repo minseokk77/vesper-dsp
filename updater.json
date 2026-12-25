@@ -1,11 +1,11 @@
 {
-    "version":  "0.3.5",
-    "notes":  "Vesper DSP v0.3.5 — 상세 진단 전체 표시 · 업데이트 노트 복원 · 업데이트 자동 확인\n\n- 현재 상태 읽기 상세 진단 전체 표시: 환경설정에서 \u0027현재 상태 읽기\u0027 클릭 시 요약 카드와 함께 WASAPI 엔진(오버런/언더런/프리셋/청크), 기본 출력 엔드포인트, APO 하트비트·프레임, 스트림 채널·샘플레이트, K11 보정, 외부 EQ, 작업 표시줄 호스트, 전체 설정이 포함된 상세 진단 JSON 전체를 화면에서 스크롤로 바로 확인할 수 있습니다.\n- 업데이트 변경 내용(릴리즈 노트) 표시 복원: 새 버전 발견 시 \u0027지금 다운로드 및 다시 시작\u0027 버튼 위에 전체 업데이트 변경 내용을 표시하며(4KB 버퍼·유니코드 이스케이프 완전 복원), 다운로드/검증 진행 상태와 실패 사유도 실시간으로 표시합니다.\n- 업데이트 자동 확인 기능 추가: 환경설정 UPDATES 섹션에 \u0027업데이트 자동 확인\u0027 ON/OFF 토글(설정 영속화, 기본 ON)을 추가해 앱 실행 시 및 실행 중 30분마다 백그라운드에서 자동 확인하며, 새 버전 발견 시 상단 버전 배지 표시 및 음악 재생을 방해하지 않는 무음 트레이 알림을 제공합니다.",
-    "pub_date":  "2026-12-25T15:59:31.456Z",
+    "version":  "0.3.6",
+    "notes":  "Vesper DSP v0.3.6 — 진단 로그 파일 경로 표시 및 원클릭 바로 이동\n\n- 현재 상태 읽기 로그 파일 경로 표시 및 원클릭 이동: 환경설정에서 \u0027현재 상태 읽기\u0027(또는 \u0027진단 복사\u0027) 클릭 시 전체 상세 진단 JSON을 %APPDATA%\\com.vesper.dsp\\diagnostics-latest.json 파일로 저장하고 경로 카드를 표시합니다.\n- 탐색기 바로 이동 / 파일 바로 열기 지원: 경로 또는 \u0027폴더 열기\u0027 클릭 시 탐색기가 해당 진단 로그 파일을 선택한 상태로 즉시 열리며, \u0027파일 열기\u0027 버튼으로 기본 편집기에서 바로 열어볼 수 있습니다.",
+    "pub_date":  "2026-12-25T16:03:58.295Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOWFKc3kyQTZ5dmMvbklzTk0wZWRRVHp0czFLVmVaYnlmZ0dzUjZhQ2NWdThSVDhWNEFlZE1kWVpLdCtRMVFEbm5zQVBGNExYaElxcUd1ODdPcEhZcFE0R2lDQjN4eFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE0MzcxCWZpbGU6VmVzcGVyRFNQXzAuMy41X3g2NC1zZXR1cC5leGUKUWxQTlhKeFZzb0NYV1dQVzYxZ0lFekdFNGRja1BsVzFpd3Y3cENQUjU2TkExWE9GRmpyWll0S0lDVjh6RTgrMEYzY2RTYStwS25Sc0F0YjJMcE4wQkE9PQo=",
-                                             "url":  "https://github.com/minseokk77/vesper-dsp/releases/download/v0.3.5/VesperDSP_0.3.5_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOWFKc3kyQTZ5dlpUTEY5KzZ2VGpzbzNNeXdBTFp4ZnNpWi9zR0w2RVRxQytDL3g3T0xGNmlvd0dROUsyMHZqb2xkVDBsdmwrZDUyeVRHUHA1L2NTYkpzaU1aSjFxbGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE0NjM4CWZpbGU6VmVzcGVyRFNQXzAuMy42X3g2NC1zZXR1cC5leGUKSlJtZ25oSmZYQzhZTVhoVE44aG5KQzhTaERRVytEZkplRjd6cWdQeDBNdWRnTXpWbXQ3S3Z3NVZpeDByMU5vYWRvbE1tR0FaQys0aWNJY0NyTUFtQ1E9PQo=",
+                                             "url":  "https://github.com/minseokk77/vesper-dsp/releases/download/v0.3.6/VesperDSP_0.3.6_x64-setup.exe"
                                          }
                   }
 }
