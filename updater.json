@@ -1,11 +1,11 @@
 {
-    "version":  "0.3.1",
-    "notes":  "Vesper DSP v0.3.1 — 네이티브 HiDPI · 게이밍 무결점 스트리밍 · K11 음량 보정 · OPRA 전체 DB 수정\n\n- **네이티브 Windows HiDPI 스케일링 지원 (100%~300%)**: 125%(120 DPI) 환경에서 GPUI와 동일한 450×1160 물리 해상도로 선명하게 렌더링하며 마우스 좌표·호버·손가락 커서·인플레이스 블러를 자동 정합.\n- **게이밍 모드 WASAPI 루프백 0-언더런 복구**: 순수 LOOPBACK 폴링 + 무음 Keepalive 스트림 + 네이티브 MixFormat 직결 + 30ms 지터 프리필 쿠션 적용으로 96 kHz → 384 kHz 업샘플링 연속 스트리밍 언더런 0건 달성.\n- **FiiO K11 Windows 음량 보정 워커 복원**: IAudioSessionManager2 + ISimpleAudioVolume 실시간 세션 동기화 및 \u000bolume-compensation.json 영속화 추가.\n- **OPRA AutoEQ 전체 DB 수용 (6,229종)**: GitHub 트리 수신 버퍼 16 MB · 최대 16,384종 확장으로 simgot_audio / ea500lm 등 전체 A~Z 모델 실시간 검색·자동 갱신 지원.\n- **Vesper EQ · 작업 표시줄 IPC 동기화**: effective_profile에 AutoEQ + Vesper EQ 합산(12밴드) 정확 반환, 작업 표시줄 버튼 WM_APP+3 즉시 처리 후 최신 상태 응답, Hi-Fi 헤드룸 조절 시 APO 텔레메트리 유지.",
-    "pub_date":  "2026-12-25T13:09:29.671Z",
+    "version":  "0.3.2",
+    "notes":  "Vesper DSP v0.3.2 — 게이밍 무음 해결 · STOP ENGINE 안전 음소거 · GPUI 1:1 아이콘·UI 정합\n\n- **게이밍 모드 무음 버그 완전 해결**: Windows 볼륨 믹서에 이전 \u000besper-dsp.exe 세션 음소거(mute=1)가 남아 있어도 wasapi_render_thread/wasapi_woofer_thread 시작 시 자체 ISimpleAudioVolume을 강제 음소거 해제·100% 고정하고, K11 음량 보정 워커가 자체 PID 세션을 건드리지 않도록 격리.\n- **STOP ENGINE 시 자동 음소거 · ENGAGE DSP 시 자동 해제 복원**: 기존 GPUI와 동일하게 엔진 중지 시 출력 엔드포인트 + 활성 세션을 즉시 음소거(중지됨 · 음소거)하고, 엔진 시작 시 음소거를 자동 해제.\n- **GPUI 원본 Heroicons 12종 정밀 아이콘 엔진 탑재**: 설정 기어 · 시그널 패스 3단 바 · 음표 · 게임패드 · 번개 · 셰브론 · 화살표 · 체크 · 닫기 · 스피커 · 정보 아이콘 12종을 원본 SVG 기반 4×4 슈퍼샘플 마스크 + DPI 영역 보간으로 100% 동일 구현 및 전용 \tray_icon.ico · WM_SETICON 적용.\n- **GPUI 1:1 UI 토큰·비율 정합**: 헤더 ACTIVE/STANDBY 중립 배지, \rounded-2xl 모드 세그먼트, 176/128px 셀렉트 박스, STOP ENGINE(#1C1C1F+흰 테두리)·MUTE(#101013, 호버 시 #09090B+순백 텍스트) 푸터 1:1 일치.",
+    "pub_date":  "2026-12-25T13:27:45.895Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOWFKc3kyQTZ5dlpCcVlzc3FxdDJuQTE1QmVhQkVWTGhyemJ6Q1BIZWlaNGxzSi8zK0NMVklWV3oxeVVsdjZSRVhVVFpjNzdvU0ZDYUtQTkpMc3ZtbFpQanpTS1J5aVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA0MTY5CWZpbGU6VmVzcGVyRFNQXzAuMy4xX3g2NC1zZXR1cC5leGUKQVpGUVhnUVppdEp1QkhTSnE0TUJBNlAvODh6V0QyVUJqakdqT2JlSjdPVUFpcFZtOWJ3aVlmNkxMaDljdzNJa3JydWNEK09QcEYremQxNEQ3eWd0RFE9PQo=",
-                                             "url":  "https://github.com/minseokk77/vesper-dsp/releases/download/v0.3.1/VesperDSP_0.3.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOWFKc3kyQTZ5dllWRzIrT29Id3ZXY1RHR3NKVUlMMDluT3oxL3ZpWktQWGdkR1VZVXZQQWg4U25YS2NrT3VOajg5ZEFROUtNc0ZCZlZNMGJQRXU5eDlYUm5WcDJMSlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA1MjY1CWZpbGU6VmVzcGVyRFNQXzAuMy4yX3g2NC1zZXR1cC5leGUKQnRscFc3dm1Nc0VYS3BHUU9jQWFqb3ZQbU5rMWZKNDRneW1QZHZXK2FsSC9OdDUvWWljOXIxU082SzNPWTVEbi9qZEhob25YMmJ0VFFGTHhYSGpRQlE9PQo=",
+                                             "url":  "https://github.com/minseokk77/vesper-dsp/releases/download/v0.3.2/VesperDSP_0.3.2_x64-setup.exe"
                                          }
                   }
 }
