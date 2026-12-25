@@ -1,11 +1,11 @@
 {
-    "version":  "0.3.2",
-    "notes":  "Vesper DSP v0.3.2 — 게이밍 무음 해결 · STOP ENGINE 안전 음소거 · GPUI 1:1 아이콘·UI 정합\n\n- **게이밍 모드 무음 버그 완전 해결**: Windows 볼륨 믹서에 이전 \u000besper-dsp.exe 세션 음소거(mute=1)가 남아 있어도 wasapi_render_thread/wasapi_woofer_thread 시작 시 자체 ISimpleAudioVolume을 강제 음소거 해제·100% 고정하고, K11 음량 보정 워커가 자체 PID 세션을 건드리지 않도록 격리.\n- **STOP ENGINE 시 자동 음소거 · ENGAGE DSP 시 자동 해제 복원**: 기존 GPUI와 동일하게 엔진 중지 시 출력 엔드포인트 + 활성 세션을 즉시 음소거(중지됨 · 음소거)하고, 엔진 시작 시 음소거를 자동 해제.\n- **GPUI 원본 Heroicons 12종 정밀 아이콘 엔진 탑재**: 설정 기어 · 시그널 패스 3단 바 · 음표 · 게임패드 · 번개 · 셰브론 · 화살표 · 체크 · 닫기 · 스피커 · 정보 아이콘 12종을 원본 SVG 기반 4×4 슈퍼샘플 마스크 + DPI 영역 보간으로 100% 동일 구현 및 전용 \tray_icon.ico · WM_SETICON 적용.\n- **GPUI 1:1 UI 토큰·비율 정합**: 헤더 ACTIVE/STANDBY 중립 배지, \rounded-2xl 모드 세그먼트, 176/128px 셀렉트 박스, STOP ENGINE(#1C1C1F+흰 테두리)·MUTE(#101013, 호버 시 #09090B+순백 텍스트) 푸터 1:1 일치.",
-    "pub_date":  "2026-12-25T13:27:45.895Z",
+    "version":  "0.3.3",
+    "notes":  "Vesper DSP v0.3.3 — 게이밍 모드 강제 종료·재시작 무음 근본 해결 및 DAC 핫플러그 복구 강화\n\n- **게이밍 모드 강제 종료·재시작 후 영구 무음 버그 근본 해결**: Direct APO(`vesper_apo.dll`)의 3초 소유자 하트비트 크래시 음소거 가드가 게이밍 모드 재시작 시 해제되지 않던 원인을 해결했습니다. 앱 시작 및 게이밍 모드 전환 시 `apo_arm_owner_heartbeat()`로 `processing_enabled=0`(이중 EQ 방지)을 유지한 채 `owner_tick`과 500ms 하트비트 스레드를 즉시 무장합니다.\n- **게이밍 모드 부팅·음소거 경합 완전 차단**: 부팅 시 `vsp_start_engine()`이 K11 볼륨 보정 워커보다 먼저 실행되도록 순서를 고정하고, 게이밍 모드 시작 시 가상 케이블(`Hi-Fi Cable Input`) 엔드포인트 음소거도 자동 해제하며, `IAudioClient::Start()` 직후 및 2초 주기로 자체 렌더 세션 음소거·100% 볼륨을 방어합니다.\n- **USB DAC 강제 전원 OFF/ON 자동 복구 강화**: WASAPI 캡처·렌더 루프에서 모든 음수 HRESULT와 1.5초 렌더 스톨(버퍼 정지)을 즉시 감지하여 기존 스트림을 안전 정리하고 DAC 복귀 시 자동으로 게이밍 모드를 재개합니다.",
+    "pub_date":  "2026-12-25T13:52:09.837Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOWFKc3kyQTZ5dllWRzIrT29Id3ZXY1RHR3NKVUlMMDluT3oxL3ZpWktQWGdkR1VZVXZQQWg4U25YS2NrT3VOajg5ZEFROUtNc0ZCZlZNMGJQRXU5eDlYUm5WcDJMSlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA1MjY1CWZpbGU6VmVzcGVyRFNQXzAuMy4yX3g2NC1zZXR1cC5leGUKQnRscFc3dm1Nc0VYS3BHUU9jQWFqb3ZQbU5rMWZKNDRneW1QZHZXK2FsSC9OdDUvWWljOXIxU082SzNPWTVEbi9qZEhob25YMmJ0VFFGTHhYSGpRQlE9PQo=",
-                                             "url":  "https://github.com/minseokk77/vesper-dsp/releases/download/v0.3.2/VesperDSP_0.3.2_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOWFKc3kyQTZ5dlZXVU0ybHB4KzY2cmRLNGU5aVhXdVl6Ykg3T0gzZXgyZ1FzK1FKbUwrMUN1eC9YZUlxdHZzUC8xNENYMXRFck8xYjJUVElSTTBlUWRZZ3VaRldHZ1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA2NzEzCWZpbGU6VmVzcGVyRFNQXzAuMy4zX3g2NC1zZXR1cC5leGUKakFnU2F3bDRINmp0TVp0a2ZvVzdBZ0FCUmNkZUQxMklVMG5KZHBVY1NPSENCdGRKc1F2TzBQVTE1bDlhU1R0OHREdCtrTjdkT0F0cEhxNzEvemZRRHc9PQo=",
+                                             "url":  "https://github.com/minseokk77/vesper-dsp/releases/download/v0.3.3/VesperDSP_0.3.3_x64-setup.exe"
                                          }
                   }
 }
