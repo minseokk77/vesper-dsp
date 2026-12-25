@@ -1,11 +1,11 @@
 {
-    "version":  "0.3.4",
-    "notes":  "Vesper DSP v0.3.4 — 전체 정밀 감사 10건 오류 수정 (리샘플러 프리셋·IPC 동시성·COM 균형·업데이터·UX)\n\n- **리샘플러 필터 프리셋 ID 1:1 정합**: `minimum_phase(0, 128-tap Hann)`와 `linear_precise(1, 256-tap BH2)`가 서로 뒤바뀌어 적용되던 버그를 수정했습니다.\n- **작업 표시줄 컨트롤 이중 토글 차단**: `WM_TIMER` 폴백과 `WM_APP+3` 사이의 단일 소비 가드를 적용해 버튼 클릭이 두 번 실행되는 레이스 컨디션을 제거했습니다.\n- **EQ 상태 뮤텍스 보호 강화**: UI 스레드(AutoEQ 토글/적용)와 Vesper EQ IPC 응답 빌더가 모두 `app[3]` 뮤텍스로 동기화되도록 보강했습니다.\n- **업데이터 안정성 강화**: 인스톨러 디스크 저장 및 프로세스 실행 실패를 검증해 실패 시 앱이 강제 종료되지 않도록 방어하고, 업데이트 확인 중복 스레드 가드를 추가했습니다.\n- **Spatial 3D · Dual Woofer 슬라이더 범위 정합**: Vocal(`-6~+8 dB`), Air(`0~+6 dB`), Spatial Width(`0.50~2.00x`), Woofer LPF(`40~200 Hz`) 범위를 DSP 엔진 상수와 1:1 일치시켰습니다.\n- **COM 참조 카운트 균형 \u0026 캡처 스톨 감시**: `CoInitializeEx`/`CoUninitialize` 짝 맞춤 및 가상 케이블 루프백 2.5초 스톨 워치독을 추가했습니다.\n- **AutoEQ · UI · 종료 안정성 개선**: AutoEQ 프로파일 다운로드 백그라운드 스레드 분리, 검색어 중점(`·`) 정규화 및 `Ctrl+A`/`Delete` 비우기, 빈 드롭다운 안내 문구, 환경설정 진단 요약 표시, `WM_ENDSESSION` 안전 종료, NSIS `vesper-dsp.exe` 잠금 해제 재시도를 적용했습니다.",
-    "pub_date":  "2026-12-25T15:50:43.485Z",
+    "version":  "0.3.5",
+    "notes":  "Vesper DSP v0.3.5 — 상세 진단 전체 표시 · 업데이트 노트 복원 · 업데이트 자동 확인\n\n- 현재 상태 읽기 상세 진단 전체 표시: 환경설정에서 \u0027현재 상태 읽기\u0027 클릭 시 요약 카드와 함께 WASAPI 엔진(오버런/언더런/프리셋/청크), 기본 출력 엔드포인트, APO 하트비트·프레임, 스트림 채널·샘플레이트, K11 보정, 외부 EQ, 작업 표시줄 호스트, 전체 설정이 포함된 상세 진단 JSON 전체를 화면에서 스크롤로 바로 확인할 수 있습니다.\n- 업데이트 변경 내용(릴리즈 노트) 표시 복원: 새 버전 발견 시 \u0027지금 다운로드 및 다시 시작\u0027 버튼 위에 전체 업데이트 변경 내용을 표시하며(4KB 버퍼·유니코드 이스케이프 완전 복원), 다운로드/검증 진행 상태와 실패 사유도 실시간으로 표시합니다.\n- 업데이트 자동 확인 기능 추가: 환경설정 UPDATES 섹션에 \u0027업데이트 자동 확인\u0027 ON/OFF 토글(설정 영속화, 기본 ON)을 추가해 앱 실행 시 및 실행 중 30분마다 백그라운드에서 자동 확인하며, 새 버전 발견 시 상단 버전 배지 표시 및 음악 재생을 방해하지 않는 무음 트레이 알림을 제공합니다.",
+    "pub_date":  "2026-12-25T15:59:31.456Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOWFKc3kyQTZ5dmFJQ1MrVGU5LzR1ejFXOFlmWE5PZnJ6WjF6a2w5R0pwTjdMSEJEN0ZHUnF1OXhsbU8wVTRqdUVETS9KdzJtalpBOHlQUDJ1VmIvbFY5bE93RG5iTnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjEzODQzCWZpbGU6VmVzcGVyRFNQXzAuMy40X3g2NC1zZXR1cC5leGUKaGVUdThvQTNXOXJETjNhbWJhWnl0Q1VwUEQwZTBVN0psa2FMYS8rdmUyNUFmR1NjL2FDNThKQzFkS3lHUmRtbDZGbEphdXAxVE1PQis4Um1ScnR3Q3c9PQo=",
-                                             "url":  "https://github.com/minseokk77/vesper-dsp/releases/download/v0.3.4/VesperDSP_0.3.4_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOWFKc3kyQTZ5dmMvbklzTk0wZWRRVHp0czFLVmVaYnlmZ0dzUjZhQ2NWdThSVDhWNEFlZE1kWVpLdCtRMVFEbm5zQVBGNExYaElxcUd1ODdPcEhZcFE0R2lDQjN4eFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE0MzcxCWZpbGU6VmVzcGVyRFNQXzAuMy41X3g2NC1zZXR1cC5leGUKUWxQTlhKeFZzb0NYV1dQVzYxZ0lFekdFNGRja1BsVzFpd3Y3cENQUjU2TkExWE9GRmpyWll0S0lDVjh6RTgrMEYzY2RTYStwS25Sc0F0YjJMcE4wQkE9PQo=",
+                                             "url":  "https://github.com/minseokk77/vesper-dsp/releases/download/v0.3.5/VesperDSP_0.3.5_x64-setup.exe"
                                          }
                   }
 }
