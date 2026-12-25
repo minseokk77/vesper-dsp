@@ -1,11 +1,11 @@
 {
-    "version":  "0.2.1",
-    "notes":  "Vesper DSP v0.2.1 — 게이밍 모드 음량·음소거 연동 및 Signal Path 입출력 표시 수정\n\n- 게이밍 모드(`Hi-Fi Cable Input` 루프백)에서 Windows 마스터 음량 슬라이더 및 음소거(`IAudioEndpointVolumeCallback`)를 실시간 감지해 팝 노이즈 없는 5ms 램프로 출력에 즉시 반영.\n- Signal Path `오디오 소스` 노드가 실제 입력 샘플레이트(예: `96 kHz · 2ch`)를 정확히 표시하고, `출력 스트림 형식` 노드와 분리 표시되도록 수정.\n- Signal Path `리샘플링` 노드가 실제 입출력 레이트 차이를 판별해 `96 kHz → 384 kHz 변환`(`적용`) 또는 동일 시 `우회`로 정확히 표시(`44.1 kHz` 소수점 레이트 포함).\n- Signal Path 모달 우측 여백(`pr-3`) 및 텍스트 줄바꿈·행간을 다듬어 긴 항목이 테두리에 붙거나 괄호만 줄바꿈되지 않도록 개선.",
-    "pub_date":  "2026-12-25T11:54:54.552Z",
+    "version":  "0.3.0",
+    "notes":  "Vesper DSP v0.3.0 — 100% 순수 Synapse Lang 네이티브 전면 전환 릴리즈\n\n- Rust + GPUI(17.84 MB) 및 WebView2 의존성을 전면 제거하고, UI · WASAPI · Direct APO · Named Pipe IPC · AutoEQ · Ed25519 업데이터까지 전체를 순수 Synapse Lang(`snc` v5.2.0) 네이티브 단일 바이너리로 전환(실행 파일 463.5 KB / 37.6배 축소, 인스톨러 826.8 KB / 9.9배 축소).\n- 제로랙 BGRA8888 프레임버퍼 제자리 3-패스 가우시안 근사 블러 + 해석적 SDF 라운드 마스크 도입으로 드롭다운·모달 첫 클릭 블러 지연 및 모서리 사각 현상을 구조적으로 원천 제거.\n- Win64 COM Event-Driven WASAPI 루프백 캡처(Hi-Fi Cable Input 볼륨/음소거 5ms 램프 연동) · AVX2+FMA3 Sinc 리샘플러 · 106-bit `dd128` 32밴드 EQ · Spatial 3D · Dual Woofer 크로스오버/위상 지연 완전 통합.\n- 기존 `%APPDATA%\\com.vesper.dsp\\dsp-settings.json`, `apo-state-v4.bin`, `Vesper EQ` 및 `VesperTaskbarHost` Named Pipe 프로토콜 100% 호환 유지.",
+    "pub_date":  "2026-12-25T12:45:35.254Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOWFKc3kyQTZ5dld3VVk5MjZLREFMNkt0UjhWTXlRUTBRQkgvWnlwWGlMRVNlVE5pOVJUVmFJbVZXOGE2MnJUbnlrdnB6OWxEQjcrdXVPWGM1OHBQcjcxc2hyaVRvb1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk5Njc0CWZpbGU6VmVzcGVyRFNQXzAuMi4xX3g2NC1zZXR1cC5leGUKVXNDb3NRMlNIcmZSVWYzN1Z1amRXN05zellubFZMMDluMmN5Z0x3eWZuV3BzL1NWSkdVcGhBd1BuVEx1UnVMMnNtTVRYZldIVU8rSUR3STNITS9TRGc9PQo=",
-                                             "url":  "https://github.com/minseokk77/vesper-dsp/releases/download/v0.2.1/VesperDSP_0.2.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOWFKc3kyQTZ5dlNrL3hCekxTaUZKZ0tOYUhuUlhRYWgxNEphNVRab2xNS2RzT0Q0ZWppVFhTMy9PdTcwMDVmYnBKRTRPdWswZWdreTdsYzRZWS8yK01QM1BSZVBWcUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAyNzM1CWZpbGU6VmVzcGVyRFNQXzAuMy4wX3g2NC1zZXR1cC5leGUKRHVFek9CK3gxaTFpTElUUnNxWGorMkJuMFRibjdkVDg4SHpWekdYa0taOXdtNjROa1g5dSsvRDNiNkJURTZ3aHVMcnM3TTJPVTJmeXBIZGlLdklvRFE9PQo=",
+                                             "url":  "https://github.com/minseokk77/vesper-dsp/releases/download/v0.3.0/VesperDSP_0.3.0_x64-setup.exe"
                                          }
                   }
 }
