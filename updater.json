@@ -1,11 +1,11 @@
 {
-    "version":  "0.3.0",
-    "notes":  "Vesper DSP v0.3.0 — 100% 순수 Synapse Lang 네이티브 전면 전환 릴리즈\n\n- Rust + GPUI(17.84 MB) 및 WebView2 의존성을 전면 제거하고, UI · WASAPI · Direct APO · Named Pipe IPC · AutoEQ · Ed25519 업데이터까지 전체를 순수 Synapse Lang(`snc` v5.2.0) 네이티브 단일 바이너리로 전환(실행 파일 463.5 KB / 37.6배 축소, 인스톨러 826.8 KB / 9.9배 축소).\n- 제로랙 BGRA8888 프레임버퍼 제자리 3-패스 가우시안 근사 블러 + 해석적 SDF 라운드 마스크 도입으로 드롭다운·모달 첫 클릭 블러 지연 및 모서리 사각 현상을 구조적으로 원천 제거.\n- Win64 COM Event-Driven WASAPI 루프백 캡처(Hi-Fi Cable Input 볼륨/음소거 5ms 램프 연동) · AVX2+FMA3 Sinc 리샘플러 · 106-bit `dd128` 32밴드 EQ · Spatial 3D · Dual Woofer 크로스오버/위상 지연 완전 통합.\n- 기존 `%APPDATA%\\com.vesper.dsp\\dsp-settings.json`, `apo-state-v4.bin`, `Vesper EQ` 및 `VesperTaskbarHost` Named Pipe 프로토콜 100% 호환 유지.",
-    "pub_date":  "2026-12-25T12:45:35.254Z",
+    "version":  "0.3.1",
+    "notes":  "Vesper DSP v0.3.1 — 네이티브 HiDPI · 게이밍 무결점 스트리밍 · K11 음량 보정 · OPRA 전체 DB 수정\n\n- **네이티브 Windows HiDPI 스케일링 지원 (100%~300%)**: 125%(120 DPI) 환경에서 GPUI와 동일한 450×1160 물리 해상도로 선명하게 렌더링하며 마우스 좌표·호버·손가락 커서·인플레이스 블러를 자동 정합.\n- **게이밍 모드 WASAPI 루프백 0-언더런 복구**: 순수 LOOPBACK 폴링 + 무음 Keepalive 스트림 + 네이티브 MixFormat 직결 + 30ms 지터 프리필 쿠션 적용으로 96 kHz → 384 kHz 업샘플링 연속 스트리밍 언더런 0건 달성.\n- **FiiO K11 Windows 음량 보정 워커 복원**: IAudioSessionManager2 + ISimpleAudioVolume 실시간 세션 동기화 및 \u000bolume-compensation.json 영속화 추가.\n- **OPRA AutoEQ 전체 DB 수용 (6,229종)**: GitHub 트리 수신 버퍼 16 MB · 최대 16,384종 확장으로 simgot_audio / ea500lm 등 전체 A~Z 모델 실시간 검색·자동 갱신 지원.\n- **Vesper EQ · 작업 표시줄 IPC 동기화**: effective_profile에 AutoEQ + Vesper EQ 합산(12밴드) 정확 반환, 작업 표시줄 버튼 WM_APP+3 즉시 처리 후 최신 상태 응답, Hi-Fi 헤드룸 조절 시 APO 텔레메트리 유지.",
+    "pub_date":  "2026-12-25T13:09:29.671Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOWFKc3kyQTZ5dlNrL3hCekxTaUZKZ0tOYUhuUlhRYWgxNEphNVRab2xNS2RzT0Q0ZWppVFhTMy9PdTcwMDVmYnBKRTRPdWswZWdreTdsYzRZWS8yK01QM1BSZVBWcUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAyNzM1CWZpbGU6VmVzcGVyRFNQXzAuMy4wX3g2NC1zZXR1cC5leGUKRHVFek9CK3gxaTFpTElUUnNxWGorMkJuMFRibjdkVDg4SHpWekdYa0taOXdtNjROa1g5dSsvRDNiNkJURTZ3aHVMcnM3TTJPVTJmeXBIZGlLdklvRFE9PQo=",
-                                             "url":  "https://github.com/minseokk77/vesper-dsp/releases/download/v0.3.0/VesperDSP_0.3.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOWFKc3kyQTZ5dlpCcVlzc3FxdDJuQTE1QmVhQkVWTGhyemJ6Q1BIZWlaNGxzSi8zK0NMVklWV3oxeVVsdjZSRVhVVFpjNzdvU0ZDYUtQTkpMc3ZtbFpQanpTS1J5aVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA0MTY5CWZpbGU6VmVzcGVyRFNQXzAuMy4xX3g2NC1zZXR1cC5leGUKQVpGUVhnUVppdEp1QkhTSnE0TUJBNlAvODh6V0QyVUJqakdqT2JlSjdPVUFpcFZtOWJ3aVlmNkxMaDljdzNJa3JydWNEK09QcEYremQxNEQ3eWd0RFE9PQo=",
+                                             "url":  "https://github.com/minseokk77/vesper-dsp/releases/download/v0.3.1/VesperDSP_0.3.1_x64-setup.exe"
                                          }
                   }
 }
